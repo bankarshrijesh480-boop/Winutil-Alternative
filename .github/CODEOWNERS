@@ -1,0 +1,36 @@
+# CODEOWNERS - NexusUtil Repository Code Ownership Matrix
+
+# Default code owners for the entire repository
+* @bankarshrijesh480-boop
+
+# Core Engine & Infrastructure
+/src/core/Engine.psm1 @bankarshrijesh480-boop
+/src/core/PathResolver.psm1 @bankarshrijesh480-boop
+/src/core/Telemetry.psm1 @bankarshrijesh480-boop
+
+# Application Module Layer
+/src/modules/apps/ @bankarshrijesh480-boop
+/src/modules/tweaks/ @bankarshrijesh480-boop
+
+# User Interface Components
+/src/ui/ @bankarshrijesh480-boop
+
+# Security & Cryptography
+/security/ @bankarshrijesh480-boop
+/tests/Security/ @bankarshrijesh480-boop
+
+# Testing Infrastructure
+/tests/ @bankarshrijesh480-boop
+
+# Documentation & Compliance
+/*.md @bankarshrijesh480-boop
+/docs/ @bankarshrijesh480-boop
+
+# GitHub Configuration
+/.github/ @bankarshrijesh480-boop
+
+# Licensing & Legal
+LICENSE* @bankarshrijesh480-boop
+EULA.md @bankarshrijesh480-boop
+PRIVACY.md @bankarshrijesh480-boop
+CODE_OF_CONDUCT.md @bankarshrijesh480-boop
