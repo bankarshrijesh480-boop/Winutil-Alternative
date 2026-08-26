@@ -1,0 +1,107 @@
+name: "🐛 Bug Report"
+description: "Report a reproducible issue or crash in NexusUtil"
+title: "[BUG] "
+labels: ["bug", "triage"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a bug in NexusUtil! Please provide detailed information to help us diagnose and fix the issue quickly.
+
+  - type: dropdown
+    id: os_build
+    attributes:
+      label: "Windows Build Version"
+      description: "Select your Windows 11 build number"
+      options:
+        - "23H2 (Latest Stable)"
+        - "24H2 (Latest Preview)"
+        - "22H2 (Previous Release)"
+        - "Other (Specify Below)"
+      validations:
+        required: true
+
+  - type: input
+    id: build_number
+    attributes:
+      label: "Exact Build Number (e.g., 23H2-22621.xxxx)"
+      placeholder: "22621.xxxxx"
+
+  - type: dropdown
+    id: powershell_version
+    attributes:
+      label: "PowerShell Version"
+      description: "Select your PowerShell version"
+      options:
+        - "PowerShell 5.1 (Integrated)"
+        - "PowerShell 7.x (Cross-platform)"
+        - "Unknown"
+      validations:
+        required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: "Describe the Bug"
+      description: "Clear and concise explanation of what happened"
+      placeholder: |
+        When I tried to install Ollama, the application froze...
+        Expected behavior: The console should display real-time output
+        Actual behavior: The UI became unresponsive
+      validations:
+        required: true
+
+  - type: textarea
+    id: reproduction_steps
+    attributes:
+      label: "Steps to Reproduce"
+      description: "Detailed steps that consistently reproduce the issue"
+      placeholder: |
+        1. Launch nexusutil.ps1
+        2. Select 'Ollama' from AI Stack Deployment
+        3. Click 'Deploy AI Environment'
+        4. Wait for 5 seconds...
+        5. GUI freezes
+      validations:
+        required: true
+
+  - type: textarea
+    id: error_log
+    attributes:
+      label: "Error Logs & Console Output"
+      description: "Paste the complete error message or console trace (from %TEMP%)"
+      render: powershell
+      placeholder: |
+        [2026-08-26 14:32:15] [ERROR] Failed to initialize WPF application
+        Exception: System.InvalidOperationException: The calling thread must be STA
+        at System.Windows.Window.ShowDialog()
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: "Screenshots or Screen Recording"
+      description: "Attach screenshots showing the bug (optional)"
+
+  - type: checkboxes
+    id: troubleshooting
+    attributes:
+      label: "Troubleshooting Completed"
+      description: "Confirm you've tried these basic troubleshooting steps"
+      options:
+        - label: "Ran as Administrator"
+          required: true
+        - label: "Disabled antivirus/security software temporarily"
+        - label: "Checked Windows 11 is up-to-date"
+        - label: "Reviewed existing closed issues"
+          required: true
+
+  - type: checkboxes
+    id: additional_context
+    attributes:
+      label: "Additional Information"
+      options:
+        - label: "Network connectivity was the issue"
+        - label: "Issue occurs when UAC elevation is disabled"
+        - label: "GPU drivers may be outdated"
+        - label: "Conflicting software installed"
