@@ -1,0 +1,73 @@
+name: "✨ Feature Request"
+description: "Suggest a new feature or capability for NexusUtil"
+title: "[FEATURE] "
+labels: ["enhancement", "triage"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for suggesting an enhancement to NexusUtil! We value community feedback to improve our platform.
+
+  - type: dropdown
+    id: feature_category
+    attributes:
+      label: "Feature Category"
+      description: "Select the category for this feature request"
+      options:
+        - "AI Stack & Installation"
+        - "System Optimization & Tweaks"
+        - "Licensing & Verification"
+        - "Automation & Scheduling"
+        - "UI/UX & Visualization"
+        - "Security & Hardening"
+        - "Performance & Efficiency"
+        - "Other"
+      validations:
+        required: true
+
+  - type: textarea
+    id: problem_statement
+    attributes:
+      label: "Problem Statement"
+      description: "Describe the problem this feature would solve"
+      placeholder: |
+        Currently, there's no way to batch schedule multiple tools for installation.
+        Users must manually select and deploy each tool individually...
+      validations:
+        required: true
+
+  - type: textarea
+    id: proposed_solution
+    attributes:
+      label: "Proposed Solution"
+      description: "Describe your ideal solution or implementation approach"
+      placeholder: |
+        Add a 'Smart Profiles' feature that allows users to create named installation
+        profiles (e.g., 'ML Developer', 'Data Scientist', 'Web Developer') with pre-configured
+        tool selections that can be deployed with a single click...
+      validations:
+        required: true
+
+  - type: textarea
+    id: alternative_approaches
+    attributes:
+      label: "Alternative Approaches"
+      description: "Describe any alternative solutions you've considered (optional)"
+
+  - type: textarea
+    id: additional_context
+    attributes:
+      label: "Additional Context"
+      description: "Any other information, examples, or references (optional)"
+
+  - type: checkboxes
+    id: acknowledgment
+    attributes:
+      label: "Acknowledgments"
+      options:
+        - label: "This feature does not exist in current release"
+          required: true
+        - label: "I've searched existing feature requests and closed issues"
+          required: true
+        - label: "This feature aligns with NexusUtil's core mission"
